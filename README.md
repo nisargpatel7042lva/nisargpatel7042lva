@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://nisargxplores-portfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=9945FF&center=true&vCenter=true&width=640&lines=Open-source+contributor+%C2%B7+ContextVM+SDK;5+hackathon+wins+%C2%B7+30%2B+projects+shipped;Bitshala+cohort+graduate+%C2%B7+Bitcoin+%2B+Lightning;Turbin3+Builders+Cohort+Q3+2026;Ackee+School+of+Solana+%C2%B7+Season+8+graduate;UI%2FUX+%C2%B7+Graphic+Design+%C2%B7+Game+Design" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=9945FF&center=true&vCenter=true&width=640&lines=Open-source+contributor+%C2%B7+ContextVM+SDK;5+hackathon+wins+%C2%B7+30%2B+projects+shipped;Bitshala+cohort+graduate+%C2%B7+Bitcoin+%2B+Lightning;BOSS+Battle+2026+runner-up+%C2%B7+Cypherpunk+track;Turbin3+Builders+Cohort+Q3+2026;Ackee+School+of+Solana+%C2%B7+Season+8+graduate;UI%2FUX+%C2%B7+Graphic+Design+%C2%B7+Game+Design" alt="Typing intro" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@ name:          Nisarg Patel
 based_in:      Vadodara, Gujarat, India
 studying:      Final-year Engineering @ SVIT Vasad
 building_on:   [Solana, Bitcoin, Ethereum, Avalanche, Stellar, Zcash]
-open_source:   ContextVM/sdk  # Nostr x Model Context Protocol
+open_source:   [ContextVM/sdk, ContextVM/rs-sdk, Bitshala-Incubator/silent-pay]
 currently:     Turbin3 Builders Cohort Q3 2026
 graduated:     [Bitshala Bitcoin cohorts, Ackee School of Solana S8]
 community:     [ETH Gujarat Core Team, Team1 India, Superteam Earn]
@@ -57,6 +57,12 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
     <th align="left">Hackathon</th>
     <th align="left">Result</th>
     <th align="left">Proof</th>
+  </tr>
+  <tr>
+    <td><b>Silent Payjoin</b><br/><sub>PayJoin addressed by silent payments</sub></td>
+    <td>Bitshala BOSS Battle 2026<br/><sub>Cypherpunk track</sub></td>
+    <td>🥈 Runner-up</td>
+    <td><a href="https://github.com/nisargpatel7042lva/sp-payjoin">Code</a></td>
   </tr>
   <tr>
     <td><b>EPOCH</b><br/><sub>Real-time prediction markets on Solana</sub></td>
@@ -132,9 +138,29 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
     <th align="center">Status</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/ContextVM/rs-sdk"><b>ContextVM/rs-sdk</b></a><br/><sub>Rust SDK for the Context Vending Machine protocol</sub></td>
+    <td>A Lightning payment rail for CEP-8 over NIP-47 (Nostr Wallet Connect), in three stacked PRs, ~5,700 lines:<br/><a href="https://github.com/ContextVM/rs-sdk/pull/117">#117</a> NIP-47 client core and mock wallet · <a href="https://github.com/ContextVM/rs-sdk/pull/118">#118</a> the payment processor · <a href="https://github.com/ContextVM/rs-sdk/pull/119">#119</a> the payment handler, e2e suite and docs</td>
+    <td align="center"><img src="https://img.shields.io/badge/in_review-D29922?style=flat-square&logo=git&logoColor=white" alt="in review" /></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/ContextVM/sdk"><b>ContextVM/sdk</b></a><br/><sub>TypeScript SDK for the Context Vending Machine protocol, bridging Nostr and MCP</sub></td>
-    <td><a href="https://github.com/ContextVM/sdk/pull/92">#92</a> · docs: fix SDK development quickstart</td>
+    <td><a href="https://github.com/ContextVM/sdk/pull/96">#96</a> · fix(payments): cancel in-flight payment verification on transport close<br/><a href="https://github.com/ContextVM/sdk/pull/93">#93</a> · test(transport): add tests for parseServerIdentity<br/><a href="https://github.com/ContextVM/sdk/pull/92">#92</a> · docs: fix SDK development quickstart</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Bitshala-Incubator/silent-pay"><b>Bitshala-Incubator/silent-pay</b></a><br/><sub>Bitcoin silent payments (BIP352) reference library</sub></td>
+    <td><a href="https://github.com/Bitshala-Incubator/silent-pay/issues/105">#105</a> · found a key-corruption bug in <code>scanOutputs()</code>: it overwrites the caller's scan key, so a wallet finds its first payment and then silently finds nothing<br/><a href="https://github.com/Bitshala-Incubator/silent-pay/pull/106">#106</a> · the fix, plus regression tests the existing suite could not catch</td>
+    <td align="center"><img src="https://img.shields.io/badge/open-1F6FEB?style=flat-square&logo=git&logoColor=white" alt="open" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ContextVM/contextvm-docs"><b>ContextVM/contextvm-docs</b></a><br/><sub>Protocol and tooling documentation</sub></td>
+    <td><a href="https://github.com/ContextVM/contextvm-docs/pull/52">#52</a> · docs(cvmi): document <code>cvmi add &lt;skill&gt;</code> and clarify skills overview</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ContextVM/cvmi"><b>ContextVM/cvmi</b></a><br/><sub>ContextVM command-line installer</sub></td>
+    <td><a href="https://github.com/ContextVM/cvmi/pull/7">#7</a> · feat(add): accept bare skill names without <code>--skill</code></td>
+    <td align="center"><img src="https://img.shields.io/badge/open-1F6FEB?style=flat-square&logo=git&logoColor=white" alt="open" /></td>
   </tr>
 </table>
 
@@ -149,6 +175,16 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
 ### Featured builds
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/nisargpatel7042lva/sp-payjoin">Silent Payjoin</a></h3>
+      <img src="https://img.shields.io/badge/🥈_Runner--up-Bitshala_BOSS_Battle_2026_·_Cypherpunk-F7931A?style=flat-square" alt="Runner-up" /><br/><br/>
+      Bitcoin payments that break the assumption chain surveillance runs on. PayJoin (BIP78) addressed by silent payment (BIP352) addresses: the receiver recognises its own output by scanning the sender's PSBT, adds a coin of its own, then recomputes the output from public data alone — so a reusable address and a broken common-input-ownership heuristic finally compose. Coin selection is UIH2-aware, 18 failure modes each degrade to a completed payment, and the whole thing runs on regtest against a real bitcoind.<br/><br/>
+      Building it surfaced a key-corruption bug in Bitshala's own <code>@silent-pay/core</code>, <a href="https://github.com/Bitshala-Incubator/silent-pay/issues/105">reported</a> and <a href="https://github.com/Bitshala-Incubator/silent-pay/pull/106">patched</a> upstream.<br/><br/>
+      <sub><code>TypeScript</code> <code>BIP78</code> <code>BIP352</code> <code>bitcoinjs-lib</code> <code>bitcoind regtest</code></sub><br/>
+      <a href="https://github.com/nisargpatel7042lva/sp-payjoin">Code</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://epoch-solana.vercel.app/">EPOCH</a></h3>
