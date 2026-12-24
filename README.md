@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://nisargxplores-portfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=9945FF&center=true&vCenter=true&width=640&lines=Open-source+contributor+%C2%B7+ContextVM+SDK;5+hackathon+wins+%C2%B7+30%2B+projects+shipped;Bitshala+cohort+graduate+%C2%B7+Bitcoin+%2B+Lightning;BOSS+Battle+2026+runner-up+%C2%B7+Cypherpunk+track;Turbin3+Builders+Cohort+Q3+2026;Ackee+School+of+Solana+%C2%B7+Season+8+graduate;UI%2FUX+%C2%B7+Graphic+Design+%C2%B7+Game+Design" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=9945FF&center=true&vCenter=true&width=640&lines=Open-source+contributor+%C2%B7+Solana%2C+ContextVM%2C+Avalanche;7+hackathon+wins+%C2%B7+30%2B+projects+shipped;Bitshala+cohort+graduate+%C2%B7+Bitcoin+%2B+Lightning;BOSS+Battle+2026+runner-up+%C2%B7+Cypherpunk+track;Turbin3+Builders+Cohort+Q3+2026;Ackee+School+of+Solana+%C2%B7+Season+8+graduate;UI%2FUX+%C2%B7+Graphic+Design+%C2%B7+Game+Design" alt="Typing intro" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@ name:          Nisarg Patel
 based_in:      Vadodara, Gujarat, India
 studying:      Final-year Engineering @ SVIT Vasad
 building_on:   [Solana, Bitcoin, Ethereum, Avalanche, Stellar, Zcash]
-open_source:   [ContextVM/sdk, ContextVM/rs-sdk, Bitshala-Incubator/silent-pay]
+open_source:   [anza-xyz, solana-foundation, solanabr, ContextVM, Bitshala-Incubator, ava-labs]
 currently:     Turbin3 Builders Cohort Q3 2026
 graduated:     [Bitshala Bitcoin cohorts, Ackee School of Solana S8]
 community:     [ETH Gujarat Core Team, Team1 India, Superteam Earn]
@@ -43,8 +43,8 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
 <p align="center">
   <img src="https://img.shields.io/badge/Projects_shipped-30%2B-9945FF?style=for-the-badge&labelColor=0D1117" alt="30+ projects" />
   <img src="https://img.shields.io/badge/Hackathons-15%2B-14F195?style=for-the-badge&labelColor=0D1117" alt="15+ hackathons" />
-  <img src="https://img.shields.io/badge/Hackathon_wins-5-F7931A?style=for-the-badge&labelColor=0D1117" alt="5 hackathon wins" />
-  <img src="https://img.shields.io/badge/Bounty_wins-12%2B-E84142?style=for-the-badge&labelColor=0D1117" alt="12+ bounty wins" />
+  <img src="https://img.shields.io/badge/Hackathon_wins-7-F7931A?style=for-the-badge&labelColor=0D1117" alt="7 hackathon wins" />
+  <img src="https://img.shields.io/badge/Bounty_wins-20%2B-E84142?style=for-the-badge&labelColor=0D1117" alt="20+ bounty wins" />
 </p>
 
 ---
@@ -57,6 +57,12 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
     <th align="left">Hackathon</th>
     <th align="left">Result</th>
     <th align="left">Proof</th>
+  </tr>
+  <tr>
+    <td><b>Mandate Bounty Agent</b><br/><sub>AI agent that pays bounties only when two proofs agree</sub></td>
+    <td>zkVerify Agent Games 2026<br/><sub>Wildcard track</sub></td>
+    <td>🥈 2nd place · 30,000 VFY</td>
+    <td><a href="https://mandate-bounty-agent.vercel.app/">Live</a> · <a href="https://github.com/nisargpatel7042lva/mandate-bounty-agent">Code</a> · <a href="https://x.com/ZKVProtocol/status/2130378666718998748">Results</a></td>
   </tr>
   <tr>
     <td><b>Silent Payjoin</b><br/><sub>PayJoin addressed by silent payments</sub></td>
@@ -96,7 +102,7 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
   </tr>
 </table>
 
-<sub>Plus 12+ Superteam Earn bounty wins across development and content, and placements in several other hackathons.</sub>
+<sub>Plus 20+ bounty wins across development and content, and placements in several other hackathons.</sub>
 
 ---
 
@@ -122,7 +128,7 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
     <td width="25%" valign="top" align="center">
       <img src="https://img.shields.io/badge/Superteam_Earn-0D1117?style=for-the-badge&logo=solana&logoColor=14F195" alt="Superteam Earn" /><br/><br/>
       <b>Bounty Hunter</b><br/>
-      <sub>12+ bounty wins<br/>Development and content tracks<br/><a href="https://superteam.fun/earn/t/nisargxplores">@nisargxplores</a></sub>
+      <sub>20+ bounty wins<br/>Development and content tracks<br/><a href="https://superteam.fun/earn/t/nisargxplores">@nisargxplores</a></sub>
     </td>
   </tr>
 </table>
@@ -145,6 +151,36 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
   <tr>
     <td><a href="https://github.com/ContextVM/sdk"><b>ContextVM/sdk</b></a><br/><sub>TypeScript SDK for the Context Vending Machine protocol, bridging Nostr and MCP</sub></td>
     <td><a href="https://github.com/ContextVM/sdk/pull/96">#96</a> · fix(payments): cancel in-flight payment verification on transport close<br/><a href="https://github.com/ContextVM/sdk/pull/93">#93</a> · test(transport): add tests for parseServerIdentity<br/><a href="https://github.com/ContextVM/sdk/pull/92">#92</a> · docs: fix SDK development quickstart</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/solana-foundation/pay"><b>solana-foundation/pay</b></a><br/><sub>CLI for agentic payments (x402, MPP, AP2)</sub></td>
+    <td><a href="https://github.com/solana-foundation/pay/pull/553">#553</a> · fix(core): throw <code>ValidateTransferError</code> for failed transactions with bigint errors<br/><a href="https://github.com/solana-foundation/pay/pull/580">#580</a> · co-authored: <code>allowedTrailingPrograms</code> option for <code>validateTransfer</code></td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/solana-foundation/program-examples"><b>solana-foundation/program-examples</b></a><br/><sub>Solana program examples</sub></td>
+    <td><a href="https://github.com/solana-foundation/program-examples/pull/827">#827</a> · fix(block-list/pinocchio): only the upgrade authority can initialize the config, closing a first-caller takeover of the config authority (<a href="https://github.com/solana-foundation/program-examples/issues/814">#814</a>)</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/anza-xyz"><b>anza-xyz</b></a><br/><sub>Solana SDK, SBPF virtual machine and build tooling</sub></td>
+    <td><a href="https://github.com/anza-xyz/solana-sdk/pull/1081">#1081</a> · <code>solana-sdk</code>: deprecate legacy seed derivation functions in favor of <code>_without_unicode_normalization</code><br/><a href="https://github.com/anza-xyz/sbpf/pull/363">#363</a> · <code>sbpf</code>: fix(memory_region): return <code>None</code> from <code>HostBuffer::get</code> when start &gt; end<br/><a href="https://github.com/anza-xyz/cargo-build-sbf/pull/133">#133</a> · <code>cargo-build-sbf</code>: bump openssl to 0.10.82 and openssl-sys to 0.9.118</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/solanabr/auditor-skill"><b>solanabr/auditor-skill</b></a><br/><sub>Agentic security-audit skill for Solana programs</sub></td>
+    <td><a href="https://github.com/solanabr/auditor-skill/pull/96">#96</a> · fix(confine): an empty <code>objects/info/alternates</code> is no alternates<br/><a href="https://github.com/solanabr/auditor-skill/pull/95">#95</a> · fix(preflight): skip a character device at the config names the sandbox mounts<br/><a href="https://github.com/solanabr/auditor-skill/pull/89">#89</a> · docs(runner): say which Anchor versions were checked for <code>--ignore-keys</code></td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/solana-foundation/solana-dev-skill"><b>solana-foundation/solana-dev-skill</b></a><br/><sub>Skills for agentic development on Solana</sub></td>
+    <td><a href="https://github.com/solana-foundation/solana-dev-skill/pull/109">#109</a> · docs(solana-dev): <code>surfnet_timeTravel</code> <code>absoluteTimestamp</code> is in milliseconds</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ava-labs/reforge"><b>ava-labs/reforge</b></a><br/><sub>Rust library wrapping Forge with a macro expansion pipeline for Solidity</sub></td>
+    <td><a href="https://github.com/ava-labs/reforge/pull/55">#55</a> · replace remaining <code>println!</code> calls with <code>sh_println!</code></td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8957E5?style=flat-square&logo=git&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
@@ -183,6 +219,15 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
       Building it surfaced a key-corruption bug in Bitshala's own <code>@silent-pay/core</code>, <a href="https://github.com/Bitshala-Incubator/silent-pay/issues/105">reported</a> and <a href="https://github.com/Bitshala-Incubator/silent-pay/pull/106">patched</a> upstream.<br/><br/>
       <sub><code>TypeScript</code> <code>BIP78</code> <code>BIP352</code> <code>bitcoinjs-lib</code> <code>bitcoind regtest</code></sub><br/>
       <a href="https://github.com/nisargpatel7042lva/sp-payjoin">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://mandate-bounty-agent.vercel.app/">Mandate Bounty Agent</a></h3>
+      <img src="https://img.shields.io/badge/🥈_2nd_place-zkVerify_Agent_Games_2026_·_Wildcard-C0C0C0?style=flat-square" alt="2nd place" /><br/><br/>
+      An AI agent that pays open-source bounties only when two proofs agree: a Reclaim zkTLS proof that the GitHub PR really merged, and a Circom/Groth16 proof, verified on zkVerify, that the payout fits the funder's mandate. The LLM proposes, the proofs dispose. Payouts settle in a <code>BountyVault</code> contract on Sepolia, with three real testnet payouts so far. Scored 29.0 against first place's 30.0 and took the 30,000 VFY prize.<br/><br/>
+      <sub><code>zkVerify</code> <code>Reclaim zkTLS</code> <code>Circom</code> <code>Foundry</code> <code>Sepolia</code></sub><br/>
+      <a href="https://mandate-bounty-agent.vercel.app/">Live demo</a> · <a href="https://github.com/nisargpatel7042lva/mandate-bounty-agent">Code</a> · <a href="https://x.com/ZKVProtocol/status/2130378666718998748">Results</a>
     </td>
   </tr>
   <tr>
@@ -271,6 +316,7 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
 
 | Project | Ecosystem | What it does | Links |
 | :-- | :-- | :-- | :-- |
+| **Extraction Dungeon** | Solana · MagicBlock | Real-time staked PvP extraction game. Stake SOL, loot a dungeon, fight, get out alive, with private rollup loot bags and VRF-rolled chests (Solana Blitz v10) | [Live](https://extractiondungeon.vercel.app) · [Code](https://github.com/nisargpatel7042lva/extraction-dungeon) |
 | **VaultKey** | Solana · Token-2022 | Permissioned DeFi vault enforcing KYC, AML, KYT and Travel Rule at the token layer through transfer hooks | [Code](https://github.com/nisargpatel7042lva/VaultKey) |
 | **Mission Control** | Solana · MagicBlock | Live ops dashboard exercising all six Ephemeral Rollup primitives, each probed by its own Anchor program | [Code](https://github.com/nisargpatel7042lva/mission-control-magicblock) |
 | **Proof-of-Moment** | World Chain | World ID-verified, time-bound NFTs of real moments, stored on Irys/Arweave | [Code](https://github.com/nisargpatel7042lva/Proof-of-Moment) |
