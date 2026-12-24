@@ -61,7 +61,7 @@ I build across chains and across disciplines. Around three years in Web3, 15+ ha
   <tr>
     <td><b>Mandate Bounty Agent</b><br/><sub>AI agent that pays bounties only when two proofs agree</sub></td>
     <td>zkVerify Agent Games 2026<br/><sub>Wildcard track</sub></td>
-    <td>🥈 2nd place · 30,000 VFY</td>
+    <td>🥈 2nd place</td>
     <td><a href="https://mandate-bounty-agent.vercel.app/">Live</a> · <a href="https://github.com/nisargpatel7042lva/mandate-bounty-agent">Code</a> · <a href="https://x.com/ZKVProtocol/status/2130378666718998748">Results</a></td>
   </tr>
   <tr>
